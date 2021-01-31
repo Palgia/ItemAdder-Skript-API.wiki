@@ -4,6 +4,8 @@ Name of a custom block
 
 `(ia|itemadder) [custom]block name of %block%`
 
+_Example:`send "%ia block name of target block of player%"`_
+
 ***
 
 Name of a custom item
@@ -16,6 +18,8 @@ Durability of a tool
 
 `(ia|itemadder) [custom]item dura[bility] of %item%`
 
+_Example:`send "%ia item durability of tool of player%"`_
+
 ***
 
 Maximum durability of a tool
@@ -27,6 +31,8 @@ Maximum durability of a tool
 Name of a custom entity _(Require CreaturesPlus)_
 
 `(ia|itemadder) [custom]entity name of %entity%`
+
+_Example:`send "%ia entity name of target entity of player%"`_
 
 ***
 
